@@ -10,12 +10,15 @@ import Avatar from '@/shared/components/avatar/Avatar.vue';
 import HeaderMenu from './HeaderMenu.vue';
 import { isTablet, isDesktop } from '@/shared/composable/useWindowResize';
 import Language from '../language/Language.vue';
-import headerConstants from '@/shared/constants/header.constant';
+import type { Header } from '@/core/models/header.model';
 
 const themeStore = useThemeStore();
 const theme = computed(() => themeStore.getTheme);
 const handleThemeToggle = () => themeStore.setTheme();
 const showDropdown = ref(false);
+const props = defineProps<{
+  items?: Header[];
+}>();
 
 const dropdownOptions = [
   {
@@ -24,7 +27,7 @@ const dropdownOptions = [
     render: () =>
       h('div', { class: 'w-[250px] p-2' }, [
         h(SearchBox, { class: 'w-full' }),
-        h(HeaderMenu, { mode: 'vertical', data: headerConstants })
+        h(HeaderMenu, { mode: 'vertical', data: props.items ?? [] })
       ])
   }
 ];
@@ -54,7 +57,7 @@ const dropdownOptions = [
     </n-space>
 
     <n-space class="hidden lg:flex" v-if="isDesktop">
-      <HeaderMenu :mode="'horizontal'" :data="headerConstants" />
+      <HeaderMenu :mode="'horizontal'" :data="props.items ?? []" />
     </n-space>
 
     <n-space>

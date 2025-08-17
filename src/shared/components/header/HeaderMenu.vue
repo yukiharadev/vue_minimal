@@ -7,14 +7,14 @@ import { buildMenuOptions } from "@/shared/utils";
 
 const props = defineProps<{
   mode: "horizontal" | "vertical";
-  data: Header[];
+  data?: Header[];
 }>();
 
 const router = useRouter();
 const route = useRoute();
 
 
-const menuOptions = computed<MenuOption[]>(() => buildMenuOptions(props.data, "", props.mode));
+const menuOptions = computed<MenuOption[]>(() => buildMenuOptions(props.data ?? [], "", props.mode));
 
 const activeKey = computed(() => route.path);
 
