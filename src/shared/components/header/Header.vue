@@ -1,0 +1,79 @@
+<script setup lang="ts">
+import { computed, ref, h } from 'vue';
+import { NLayoutHeader, NSpace, NDropdown } from 'naive-ui';
+import Logo from '@/shared/components/logo/Logo.vue';
+import Button from '@/shared/components/button/Button.vue';
+import { Moon, Sun, Menu2 } from '@vicons/tabler';
+import useThemeStore from '@/ui/stores/theme.store';
+import SearchBox from '@/shared/components/searchbox/SearchBox.vue';
+import Avatar from '@/shared/components/avatar/Avatar.vue';
+import HeaderMenu from './HeaderMenu.vue';
+import { isTablet, isDesktop } from '@/shared/composable/useWindowResize';
+import Language from '../language/Language.vue';
+import headerConstants from '@/shared/constants/header.constant';
+
+const themeStore = useThemeStore();
+const theme = computed(() => themeStore.getTheme);
+const handleThemeToggle = () => themeStore.setTheme();
+const showDropdown = ref(false);
+
+const dropdownOptions = [
+  {
+    key: 'menu',
+    type: 'render',
+    render: () =>
+      h('div', { class: 'w-[250px] p-2' }, [
+        h(SearchBox, { class: 'w-full' }),
+        h(HeaderMenu, { mode: 'vertical', data: headerConstants })
+      ])
+  }
+];
+</script>
+
+<template>
+  <n-layout-header
+    class="px-3 py-2 flex justify-between items-center sticky top-0 z-10 bg-white dark:bg-neutral-900"
+  >
+    <n-space class="flex items-center !flex-nowrap">
+      <n-dropdown
+        v-if="isTablet"
+        trigger="click"
+        :show="showDropdown"
+        @update:show="showDropdown = $event"
+        :options="dropdownOptions"
+        placement="bottom-end"
+      >
+        <Button circle>
+          <template #icon>
+            <Menu2 />
+          </template>
+        </Button>
+      </n-dropdown>
+      <Logo class="h-[40px] py-1 mr-1" />
+      <SearchBox v-if="isDesktop" />
+    </n-space>
+
+    <n-space class="hidden lg:flex" v-if="isDesktop">
+      <HeaderMenu :mode="'horizontal'" :data="headerConstants" />
+    </n-space>
+
+    <n-space>
+      <div class="flex items-center gap-2">
+        <Language/>
+        <Button
+          type="primary"
+          
+          circle
+          secondary
+          @click="handleThemeToggle"
+          class="flex items-center justify-center"
+        >
+          <template #icon>
+            <component :is="theme === 'light' ? Moon : Sun" />
+          </template>
+        </Button>
+        <Avatar />
+      </div>
+    </n-space>
+  </n-layout-header>
+</template>

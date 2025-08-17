@@ -1,0 +1,23 @@
+<script setup lang="ts">
+import { NLayout, NLayoutContent } from 'naive-ui';
+import Header from '@/shared/components/header/Header.vue';
+import Footer from '@/shared/components/footer/Footer.vue';
+import Sidebar from '@/shared/components/sidebar/Sidebar.vue';
+</script>
+
+<template>
+  <n-layout position="absolute" :native-scrollbar="false" class="h-screen">
+    <Header />
+    <n-layout has-sider position="absolute" class="h-screen">
+      <Sidebar />
+      <n-layout :native-scrollbar="false">
+        <n-layout-content content-style="padding: 64px 24px;" >
+          <RouterView />
+        </n-layout-content>
+      </n-layout>
+    </n-layout>
+    <Footer />
+  </n-layout>
+</template>
+
+<style lang="css" scoped></style>
