@@ -8,8 +8,6 @@ const i18n = createI18n({
     globalInjection: true,
     fallbackLocale: Language.Vietnamese,
     messages: translate,
-    missingWarn: false,
-    fallbackWarn: false,
 })
 
 export default i18n;

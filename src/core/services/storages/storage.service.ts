@@ -31,23 +31,6 @@ class StorageService {
         sessionStorage.clear();
     }
 
-    static getCookie(key: string) {
-        return document.cookie.split('; ').find(row => row.startsWith(`${key}=`))?.split('=')[1];
-    }
-
-    static setCookie(key: string, value: string) {
-        document.cookie = `${key}=${value}; path=/`;
-    }
-
-    static removeCookie(key: string) {
-        document.cookie = `${key}=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;`;
-    }
-
-    static clearAllStorage() {
-        localStorage.clear();
-        sessionStorage.clear();
-        document.cookie = '';
-    }
 }
 
 export default StorageService;

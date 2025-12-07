@@ -2,7 +2,7 @@ export const Language = {
     English: "en",
     Vietnamese: "vi",
     Japanese: "ja",
-    Korean: "ko",
+    Korean: "kr",
     Chinese: "zh",
     Russian: "ru",
     German: "de",

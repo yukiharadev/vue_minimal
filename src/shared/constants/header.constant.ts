@@ -74,7 +74,7 @@ const headerConstants: Header[] = [
   {
     id: "7",
     icon: Calendar,
-    title: "header.ReleasesSchedule",
+    title: "header.releasesSchedule",
     to: "/releases-schedule",
   },
 ];
