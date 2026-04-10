@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "Жанры",
+    "categories": "Категории",
+    "movies": "Фильмы",
+    "tvShows": "Телешоу",
+    "countries": "Страны",
+    "actors": "Актеры",
+    "releasesSchedule": "Расписание выхода",
+    "language": "Язык"
+  },
+  "language": {
+    "english": "Английский",
+    "vietnamese": "Вьетнамский",
+    "japanese": "Японский",
+    "korean": "Корейский",
+    "chinese": "Китайский",
+    "russian": "Русский",
+    "german": "Немецкий",
+    "french": "Французский"
+  },
+  "common": {
+    "genres": "Жанры",
+    "categories": "Категории",
+    "movies": "Фильмы",
+    "tvShows": "Телешоу",
+    "countries": "Страны",
+    "actors": "Актеры",
+    "releases_schedule": "Расписание выхода",
+    "login": "Войти",
+    "register": "Регистрация",
+    "home": "Главная",
+    "dashboard": "Панель управления"
+  }
+}

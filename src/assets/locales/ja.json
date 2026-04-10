@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "ジャンル",
+    "categories": "カテゴリ",
+    "movies": "映画",
+    "tvShows": "テレビショー",
+    "countries": "国",
+    "actors": "俳優",
+    "releasesSchedule": "公開スケジュール",
+    "language": "言語"
+  },
+  "language": {
+    "english": "英語",
+    "vietnamese": "ベトナム語",
+    "japanese": "日本語",
+    "korean": "韓国語",
+    "chinese": "中国語",
+    "russian": "ロシア語",
+    "german": "ドイツ語",
+    "french": "フランス語"
+  },
+  "common": {
+    "genres": "ジャンル",
+    "categories": "カテゴリ",
+    "movies": "映画",
+    "tvShows": "テレビショー",
+    "countries": "国",
+    "actors": "俳優",
+    "releases_schedule": "公開スケジュール",
+    "login": "ログイン",
+    "register": "登録",
+    "home": "ホーム",
+    "dashboard": "ダッシュボード"
+  }
+}

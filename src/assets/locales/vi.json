@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "Thể loại",
+    "categories": "Danh mục",
+    "movies": "Phim",
+    "tvShows": "Phim truyền hình",
+    "countries": "Quốc gia",
+    "actors": "Diễn viên",
+    "releasesSchedule": "Lịch phát hành",
+    "language": "Ngôn ngữ"
+  },
+  "language": {
+    "english": "Tiếng Anh",
+    "vietnamese": "Tiếng Việt",
+    "japanese": "Tiếng Nhật",
+    "korean": "Tiếng Hàn",
+    "chinese": "Tiếng Trung",
+    "russian": "Tiếng Nga",
+    "german": "Tiếng Đức",
+    "french": "Tiếng Pháp"
+  },
+  "common": {
+    "genres": "Thể loại",
+    "categories": "Danh mục",
+    "movies": "Phim",
+    "tvShows": "Phim truyền hình",
+    "countries": "Quốc gia",
+    "actors": "Diễn viên",
+    "releases_schedule": "Lịch phát hành",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "home": "Trang chủ",
+    "dashboard": "Bảng điều khiển"
+  }
+}

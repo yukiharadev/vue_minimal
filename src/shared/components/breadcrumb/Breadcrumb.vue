@@ -17,7 +17,7 @@ import { Home } from "@vicons/ionicons5";
 import { buildMenuOptions } from "@/shared/utils/menu.utils";
 import type { MenuOption } from "naive-ui";
 import { NBreadcrumb, NBreadcrumbItem, NButton } from "naive-ui";
-import type { Header } from "@/core/models/header.model";
+import type { Header } from "@/shared/types/header.type";
 
 const props = defineProps<{
     items: Header[];

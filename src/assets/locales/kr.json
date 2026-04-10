@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "장르",
+    "categories": "카테고리",
+    "movies": "영화",
+    "tvShows": "TV 쇼",
+    "countries": "국가",
+    "actors": "배우",
+    "releasesSchedule": "개봉 일정",
+    "language": "언어"
+  },
+  "language": {
+    "english": "영어",
+    "vietnamese": "베트남어",
+    "japanese": "일본어",
+    "korean": "한국어",
+    "chinese": "중국어",
+    "russian": "러시아어",
+    "german": "독일어",
+    "french": "프랑스어"
+  },
+  "common": {
+    "genres": "장르",
+    "categories": "카테고리",
+    "movies": "영화",
+    "tvShows": "TV 쇼",
+    "countries": "국가",
+    "actors": "배우",
+    "releases_schedule": "개봉 일정",
+    "login": "로그인",
+    "register": "등록",
+    "home": "홈",
+    "dashboard": "대시보드"
+  }
+}

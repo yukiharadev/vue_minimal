@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "Genres",
+    "categories": "Catégories",
+    "movies": "Films",
+    "tvShows": "Séries télévisées",
+    "countries": "Pays",
+    "actors": "Acteurs",
+    "releasesSchedule": "Programme de sortie",
+    "language": "Langue"
+  },
+  "language": {
+    "english": "Anglais",
+    "vietnamese": "Vietnamien",
+    "japanese": "Japonais",
+    "korean": "Coréen",
+    "chinese": "Chinois",
+    "russian": "Russe",
+    "german": "Allemand",
+    "french": "Français"
+  },
+  "common": {
+    "genres": "Genres",
+    "categories": "Catégories",
+    "movies": "Films",
+    "tvShows": "Séries télévisées",
+    "countries": "Pays",
+    "actors": "Acteurs",
+    "releases_schedule": "Programme de sortie",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "home": "Accueil",
+    "dashboard": "Tableau de bord"
+  }
+}

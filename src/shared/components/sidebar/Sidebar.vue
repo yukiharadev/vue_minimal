@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { NLayoutSider } from 'naive-ui';
 import HeaderMenu from '../header/HeaderMenu.vue';
-import headerConstants from '@/shared/constants/header.constant';
+import headerConstants from '@/configs/constants/header.constant';
 </script>
 
 <template>

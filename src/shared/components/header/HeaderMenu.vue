@@ -2,7 +2,7 @@
 import { NMenu, type MenuOption } from "naive-ui";
 import { useRoute, useRouter } from "vue-router";
 import { computed } from "vue";
-import type { Header } from "@/core/models/header.model";
+import type { Header } from "@/shared/types/header.type";
 import { buildMenuOptions } from "@/shared/utils";
 
 const props = defineProps<{

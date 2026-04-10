@@ -1,0 +1,35 @@
+{
+  "header": {
+    "genres": "Genres",
+    "categories": "Kategorien",
+    "movies": "Filme",
+    "tvShows": "Fernsehshows",
+    "countries": "Länder",
+    "actors": "Schauspieler",
+    "releasesSchedule": "Veröffentlichungsplan",
+    "language": "Sprache"
+  },
+  "language": {
+    "english": "Englisch",
+    "vietnamese": "Vietnamesisch",
+    "japanese": "Japanisch",
+    "korean": "Koreanisch",
+    "chinese": "Chinesisch",
+    "russian": "Russisch",
+    "german": "Deutsch",
+    "french": "Französisch"
+  },
+  "common": {
+    "genres": "Genres",
+    "categories": "Kategorien",
+    "movies": "Filme",
+    "tvShows": "Fernsehshows",
+    "countries": "Länder",
+    "actors": "Schauspieler",
+    "releases_schedule": "Veröffentlichungsplan",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "home": "Startseite",
+    "dashboard": "Instrumententafel"
+  }
+}

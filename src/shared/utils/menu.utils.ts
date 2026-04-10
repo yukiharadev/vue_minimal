@@ -1,4 +1,4 @@
-import type { Header } from "@/core/models/header.model";
+import type { Header } from "@/shared/types/header.type";
 import { NIcon, type MenuOption } from "naive-ui";
 import { translate } from "@/shared/utils";
 import { h, type Component } from "vue";

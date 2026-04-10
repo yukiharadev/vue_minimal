@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { RouterView } from 'vue-router';
 import { NConfigProvider, lightTheme, darkTheme, NLoadingBarProvider, NNotificationProvider } from 'naive-ui';
-import useThemeStore from '@/ui/stores/theme.store';
+import useThemeStore from '@/app/stores/theme.store';
 
 const themeStore = useThemeStore();
 

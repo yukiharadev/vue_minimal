@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { NAvatar, NIcon, NDropdown } from 'naive-ui';
-import useThemeStore from '@/ui/stores/theme.store';
+import useThemeStore from '@/app/stores/theme.store';
 import { computed, h, type Component } from 'vue';
-import menuAvatarOptions from '@/shared/constants/menu-avatar.constant';
+import menuAvatarOptions from '@/configs/constants/menu-avatar.constant';
 
 const themeStore = useThemeStore();
 const theme = computed(() => themeStore.getTheme);

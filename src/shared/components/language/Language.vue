@@ -2,9 +2,9 @@
 import { NDropdown, NButton, NIcon } from 'naive-ui';
 import { Language as LanguageIcon } from '@vicons/tabler';
 import { computed, h } from 'vue';
-import languageConstants from '@/shared/constants/language.constant';
-import useLanguageStore from '@/ui/stores/language.store';
-import { Language as LanguageEnum } from '@/domain/enums/language.enum';
+import languageConstants from '@/configs/constants/language.constant';
+import useLanguageStore from '@/app/stores/language.store';
+import { Language as LanguageEnum } from '@/configs/enums/language.enum';
 import { translate } from '@/shared/utils';
 
 const languageStore = useLanguageStore();

@@ -4,13 +4,13 @@ import { NLayoutHeader, NSpace, NDropdown } from 'naive-ui';
 import Logo from '@/shared/components/logo/Logo.vue';
 import Button from '@/shared/components/button/Button.vue';
 import { Moon, Sun, Menu2 } from '@vicons/tabler';
-import useThemeStore from '@/ui/stores/theme.store';
+import useThemeStore from '@/app/stores/theme.store';
 import SearchBox from '@/shared/components/searchbox/SearchBox.vue';
 import Avatar from '@/shared/components/avatar/Avatar.vue';
 import HeaderMenu from './HeaderMenu.vue';
 import { isDesktop } from '@/shared/composable/useWindowResize';
 import Language from '../language/Language.vue';
-import type { Header } from '@/core/models/header.model';
+import type { Header } from '@/shared/types/header.type';
 
 const themeStore = useThemeStore();
 const theme = computed(() => themeStore.getTheme);

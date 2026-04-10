@@ -1,16 +1,15 @@
 @import "tailwindcss";
 
-/* Custom scrollbar nhỏ + không viền */
 .small-scrollbar::-webkit-scrollbar {
-  width: 4px;               /* độ rộng scrollbar */
+  width: 4px;             
 }
 
 .small-scrollbar::-webkit-scrollbar-track {
-  background: transparent;  /* không viền, không nền */
+  background: transparent; 
 }
 
 .small-scrollbar::-webkit-scrollbar-thumb {
-  background-color: rgba(0,0,0,0.3); /* màu thanh kéo */
+  background-color: rgba(0,0,0,0.3); 
   border-radius: 4px;
 }
 
